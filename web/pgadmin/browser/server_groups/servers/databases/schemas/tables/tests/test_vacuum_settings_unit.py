@@ -139,6 +139,10 @@ class TestVacuumSettingsVersionGating(BaseTestGenerator):
             by_name['autovacuum_vacuum_scale_factor']['setting'], 0.2)
         self.assertEqual(
             by_name['autovacuum_vacuum_threshold']['setting'], 50)
+        # autovacuum_vacuum_cost_delay is a real, so the grid must accept
+        # fractional values such as 2.5
+        self.assertEqual(
+            by_name['autovacuum_vacuum_cost_delay']['column_type'], 'number')
 
 
 class TestVacuumSettingsParse(BaseTestGenerator):

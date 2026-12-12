@@ -25,7 +25,7 @@
     "autovacuum_analyze_threshold": {"name": "autovacuum_analyze_threshold", "label": "ANALYZE base threshold", "type": "integer"},
     "autovacuum_vacuum_scale_factor": {"name": "autovacuum_vacuum_scale_factor", "label": "VACUUM scale factor", "type": "number"},
     "autovacuum_analyze_scale_factor": {"name": "autovacuum_analyze_scale_factor", "label": "ANALYZE scale factor", "type": "number"},
-    "autovacuum_vacuum_cost_delay": {"name": "autovacuum_vacuum_cost_delay", "label": "VACUUM cost delay", "type": "integer"},
+    "autovacuum_vacuum_cost_delay": {"name": "autovacuum_vacuum_cost_delay", "label": "VACUUM cost delay", "type": "number"},
     "autovacuum_vacuum_cost_limit": {"name": "autovacuum_vacuum_cost_limit", "label": "VACUUM cost limit", "type": "integer"},
     "autovacuum_freeze_max_age": {"name": "autovacuum_freeze_max_age", "label": "FREEZE maximum age", "type": "integer"},
     "vacuum_freeze_min_age": {"name": "autovacuum_freeze_min_age", "label": "FREEZE minimum age", "type": "integer"},
@@ -41,7 +41,7 @@
   {
     "autovacuum_vacuum_threshold": {"name": "autovacuum_vacuum_threshold", "label": "VACUUM base threshold", "type": "integer"},
     "autovacuum_vacuum_scale_factor": {"name": "autovacuum_vacuum_scale_factor", "label": "VACUUM scale factor", "type": "number"},
-    "autovacuum_vacuum_cost_delay": {"name": "autovacuum_vacuum_cost_delay", "label": "VACUUM cost delay", "type": "integer"},
+    "autovacuum_vacuum_cost_delay": {"name": "autovacuum_vacuum_cost_delay", "label": "VACUUM cost delay", "type": "number"},
     "autovacuum_vacuum_cost_limit": {"name": "autovacuum_vacuum_cost_limit", "label": "VACUUM cost limit", "type": "integer"},
     "autovacuum_freeze_max_age": {"name": "autovacuum_freeze_max_age", "label": "FREEZE maximum age", "type": "integer"},
     "vacuum_freeze_min_age": {"name": "autovacuum_freeze_min_age", "label": "FREEZE minimum age", "type": "integer"},
