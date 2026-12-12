@@ -129,9 +129,10 @@ applicable for PG/EPAS version 12 and above.
 * Use the *Kind* field to choose whether the column is *STORED*, where its
   value is computed when the row is written and kept like that of an ordinary
   column, or *VIRTUAL*, where its value is computed whenever the column is
-  read and takes no storage. The default is *STORED*. This field is applicable
-  for PG/EPAS version 18 and above, and cannot be changed once the column
-  exists.
+  read and takes no storage. As in PostgreSQL, the default is *VIRTUAL*. This
+  field is applicable for PG/EPAS version 18 and above, and cannot be changed
+  once the column exists; on older versions a generated column is always
+  *STORED*.
 
 Click the *Variables* tab to continue.
 
